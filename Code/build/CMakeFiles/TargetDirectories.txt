@@ -1,0 +1,7 @@
+/Users/ed.amoruso/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/PHD-Research-All/PHD-Research-18 (Polymorphic Defense)/Code/build/CMakeFiles/polymorphic_av.dir
+/Users/ed.amoruso/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/PHD-Research-All/PHD-Research-18 (Polymorphic Defense)/Code/build/CMakeFiles/edit_cache.dir
+/Users/ed.amoruso/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/PHD-Research-All/PHD-Research-18 (Polymorphic Defense)/Code/build/CMakeFiles/rebuild_cache.dir
+/Users/ed.amoruso/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/PHD-Research-All/PHD-Research-18 (Polymorphic Defense)/Code/build/CMakeFiles/list_install_components.dir
+/Users/ed.amoruso/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/PHD-Research-All/PHD-Research-18 (Polymorphic Defense)/Code/build/CMakeFiles/install.dir
+/Users/ed.amoruso/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/PHD-Research-All/PHD-Research-18 (Polymorphic Defense)/Code/build/CMakeFiles/install/local.dir
+/Users/ed.amoruso/Library/CloudStorage/OneDrive-UniversityofCentralFlorida/PHD-Research-All/PHD-Research-18 (Polymorphic Defense)/Code/build/CMakeFiles/install/strip.dir
